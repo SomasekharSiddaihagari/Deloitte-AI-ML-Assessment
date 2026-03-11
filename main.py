@@ -1,3 +1,11 @@
+# ─────────────────────────────────────────────────────────────
+# Deloitte Graduate Hiring – AI & Machine Learning Assessment
+# Author  : Somu
+# Date    : March 2026
+# Description: End-to-end ML pipeline covering EDA, preprocessing,
+#              classification, regression, prediction & clustering.
+# ─────────────────────────────────────────────────────────────
+
 import numpy as np
 import pandas as pd
 from sklearn.datasets import load_iris, load_diabetes
@@ -225,7 +233,7 @@ for i, centre in enumerate(kmeans.cluster_centers_):
     print(f"   Cluster {i} ({cluster_map[i]:<12}): {[f'{v:.2f}' for v in centre]}")
 
 # ─────────────────────────────────────────────────────────────
-# FINAL SUMMARY
+# summary
 # ─────────────────────────────────────────────────────────────
 print("\n" + "=" * 60)
 print("  ASSESSMENT SUMMARY")
